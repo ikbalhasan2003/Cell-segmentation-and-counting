@@ -1,0 +1,44 @@
+{
+  "FG96_balanced": {
+    "path": "cell_seg\\weights\\unet_foreground_96.pth",
+    "sha256": "0ebc9a70655fa653b18e53325766d67bdf4aeaec6a3538d64efbdada50f4b662",
+    "size": 96,
+    "params": {
+      "clip": 2.0,
+      "blur_k": 3,
+      "thresh": 0.5,
+      "kernel": 1,
+      "peak_ratio": 0.4,
+      "min_dist": 5,
+      "min_area": 10
+    },
+    "url": "http://127.0.0.1:7861/",
+    "endpoint": "/segment",
+    "reset": true,
+    "empty": true,
+    "parity": true
+  },
+  "FG128_matched": {
+    "path": "cell_seg\\outputs\\unet_foreground_128.pth",
+    "sha256": "24ebbe0c1ea5c23b2994e86dda073f5495fc23e5f24d99747cefd332943a74ec",
+    "size": 128,
+    "params": {
+      "clip": 2.0,
+      "blur_k": 3,
+      "thresh": 0.5,
+      "kernel": 1,
+      "peak_ratio": 0.55,
+      "min_dist": 7,
+      "min_area": 10
+    },
+    "url": "http://127.0.0.1:7861/",
+    "endpoint": "/segment",
+    "reset": true,
+    "empty": true,
+    "parity": true
+  },
+  "missing": {
+    "url": "http://127.0.0.1:7861/",
+    "status": "<div class=\"status error\" role=\"status\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m15 9-6 6M9 9l6 6\"/></svg><div>Compact U-Net weights not found at D:\\Microscopic-Cell-Image-_Adhesion-Segmentation-and-Automatic-Counting-System-main\\project_notes\\session5_evidence\\absent_checkpoint\\unet_foreground_96.pth. Copy cell_seg/outputs/unet_foreground_96.pth to D:\\Microscopic-Cell-Image-_Adhesion-Segmentation-and-Automatic-Counting-System-main\\project_notes\\session5_evidence\\absent_checkpoint\\unet_foreground_96.pth.</div></div>"
+  }
+}

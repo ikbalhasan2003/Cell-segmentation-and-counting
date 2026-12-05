@@ -1,0 +1,137 @@
+{
+  "selected": "FG128_matched",
+  "criterion": "strictly higher mean image F1 than Session 3; ties by count MAE",
+  "device": "CPU",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "torch": "2.15.0+cpu",
+  "torch_threads": 4,
+  "opencv_threads": 1,
+  "candidates": {
+    "FG96_balanced": {
+      "path": "cell_seg\\weights\\unet_foreground_96.pth",
+      "sha256": "0ebc9a70655fa653b18e53325766d67bdf4aeaec6a3538d64efbdada50f4b662",
+      "size": 96,
+      "params": {
+        "clip": 2.0,
+        "blur_k": 3,
+        "thresh": 0.5,
+        "kernel": 1,
+        "peak_ratio": 0.4,
+        "min_dist": 5,
+        "min_area": 10
+      }
+    },
+    "FG96_watershed": {
+      "path": "cell_seg\\weights\\unet_foreground_96.pth",
+      "sha256": "0ebc9a70655fa653b18e53325766d67bdf4aeaec6a3538d64efbdada50f4b662",
+      "size": 96,
+      "params": {
+        "clip": 2.0,
+        "blur_k": 3,
+        "thresh": 0.5,
+        "kernel": 1,
+        "peak_ratio": 0.55,
+        "min_dist": 7,
+        "min_area": 10
+      }
+    },
+    "FG128_matched": {
+      "path": "cell_seg\\outputs\\unet_foreground_128.pth",
+      "sha256": "24ebbe0c1ea5c23b2994e86dda073f5495fc23e5f24d99747cefd332943a74ec",
+      "size": 128,
+      "params": {
+        "clip": 2.0,
+        "blur_k": 3,
+        "thresh": 0.5,
+        "kernel": 1,
+        "peak_ratio": 0.55,
+        "min_dist": 7,
+        "min_area": 10
+      }
+    },
+    "FG128_calibrated": {
+      "path": "cell_seg\\outputs\\unet_foreground_128.pth",
+      "sha256": "24ebbe0c1ea5c23b2994e86dda073f5495fc23e5f24d99747cefd332943a74ec",
+      "size": 128,
+      "params": {
+        "clip": 2.0,
+        "blur_k": 3,
+        "thresh": 0.35,
+        "kernel": 1,
+        "peak_ratio": 0.4,
+        "min_dist": 5,
+        "min_area": 10
+      }
+    },
+    "FG128_calibrated_watershed": {
+      "path": "cell_seg\\outputs\\unet_foreground_128.pth",
+      "sha256": "24ebbe0c1ea5c23b2994e86dda073f5495fc23e5f24d99747cefd332943a74ec",
+      "size": 128,
+      "params": {
+        "clip": 2.0,
+        "blur_k": 3,
+        "thresh": 0.35,
+        "kernel": 1,
+        "peak_ratio": 0.55,
+        "min_dist": 7,
+        "min_area": 10
+      }
+    },
+    "Boundary128_matched": {
+      "path": "cell_seg\\outputs\\unet_boundary_128.pth",
+      "sha256": "9b17fe013d60eae854fdec7a73cc4f7fa3c91bca7ca77a020e84939400e1cf06",
+      "size": 128,
+      "params": {
+        "clip": 2.0,
+        "blur_k": 3,
+        "thresh": 0.5,
+        "kernel": 1,
+        "peak_ratio": 0.55,
+        "min_dist": 7,
+        "min_area": 10
+      }
+    },
+    "Boundary128_calibrated": {
+      "path": "cell_seg\\outputs\\unet_boundary_128.pth",
+      "sha256": "9b17fe013d60eae854fdec7a73cc4f7fa3c91bca7ca77a020e84939400e1cf06",
+      "size": 128,
+      "params": {
+        "clip": 2.0,
+        "blur_k": 3,
+        "thresh": 0.65,
+        "kernel": 1,
+        "peak_ratio": 0.4,
+        "min_dist": 5,
+        "min_area": 10
+      }
+    },
+    "Boundary128_calibrated_watershed": {
+      "path": "cell_seg\\outputs\\unet_boundary_128.pth",
+      "sha256": "9b17fe013d60eae854fdec7a73cc4f7fa3c91bca7ca77a020e84939400e1cf06",
+      "size": 128,
+      "params": {
+        "clip": 2.0,
+        "blur_k": 3,
+        "thresh": 0.65,
+        "kernel": 1,
+        "peak_ratio": 0.55,
+        "min_dist": 7,
+        "min_area": 10
+      }
+    },
+    "FG160_watershed": {
+      "path": "project_notes\\session4_evidence\\unet_foreground_160_experimental.pth",
+      "sha256": "51e4a22de1de4e1f986f30f27593e6751ac7d122fba60cebd5a72f4baddcb011",
+      "size": 160,
+      "params": {
+        "clip": 2.0,
+        "blur_k": 3,
+        "thresh": 0.5,
+        "kernel": 1,
+        "peak_ratio": 0.55,
+        "min_dist": 7,
+        "min_area": 10
+      }
+    }
+  }
+}

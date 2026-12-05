@@ -1,0 +1,25 @@
+﻿Current working folder: D:\Microscopic-Cell-Image-_Adhesion-Segmentation-and-Automatic-Counting-System-main\cell_seg\outputs\ui_session8_work\relative-path-probe\app
+
+Batch root expanded after changing directory: D:\Microscopic-Cell-Image-_Adhesion-Segmentation-and-Automatic-Counting-System-main\cell_seg\outputs\ui_session8_work\relative-path-probe\app\
+
+
+
+
+
+ Cell Segmentation and Counting
+
+ Starting... your web browser will open automatically (10-30 s on first start).
+
+ Keep this window open while using the app. Close it to stop the app.
+
+
+
+系统找不到指定的路径。
+
+
+
+ The app stopped with an error. See the message above and app\outputs\app.log
+
+请按任意键继续. . . 
+
+

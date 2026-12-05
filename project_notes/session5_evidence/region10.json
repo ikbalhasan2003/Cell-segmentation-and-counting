@@ -1,0 +1,43 @@
+{
+  "bounds_y0_y1_x0_x1": [
+    14,
+    125,
+    51,
+    195
+  ],
+  "reference_ids": [
+    1,
+    6,
+    13,
+    17,
+    18,
+    20,
+    30,
+    32,
+    53,
+    58,
+    65,
+    68,
+    76,
+    77,
+    80
+  ],
+  "results": {
+    "FG96_balanced": {
+      "majority_groups": {
+        "10": 15
+      },
+      "missed": 0,
+      "splits": 0,
+      "under_half": 0
+    },
+    "FG128_matched": {
+      "majority_groups": {
+        "9": 15
+      },
+      "missed": 0,
+      "splits": 0,
+      "under_half": 0
+    }
+  }
+}

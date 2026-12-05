@@ -1,0 +1,14 @@
+{
+  "seed": 45,
+  "epochs": 2,
+  "input_size": 160,
+  "train_images": 536,
+  "batch_size": 16,
+  "updates": 68,
+  "optimizer": "Adam",
+  "lr": 0.002,
+  "loss": "BCE + Dice",
+  "device": "cpu",
+  "warm_start": "unet_foreground_128.pth",
+  "fit_seconds": 17.84456420002971
+}

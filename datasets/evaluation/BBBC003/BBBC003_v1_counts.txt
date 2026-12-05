@@ -1,0 +1,16 @@
+Image	manual count #1
+7_19_M1E6.tif	8
+7_19_M1E18.tif	8
+7_19_M1E4.tif	8
+7_19_M1E3.tif	12
+7_19_M2E6.tif	12
+7_19_M2E10.tif	15
+7_19_M2E4.tif	16
+7_19_M2E5.tif	16
+7_19_M2E13.tif	13
+7_19_M2E15.tif	14
+7_19_M2E8.tif	16
+7_19_M2E2.tif	17
+7_20_M3M1.tif	21
+7_20_M3M9.tif	26
+7_20_M3M10.tif	25

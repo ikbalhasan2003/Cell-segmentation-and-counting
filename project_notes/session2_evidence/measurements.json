@@ -1,0 +1,103 @@
+{
+  "url": "http://127.0.0.1:7860/",
+  "checkpoint": "0ebc9a70655fa653b18e53325766d67bdf4aeaec6a3538d64efbdada50f4b662",
+  "settings": {
+    "clip": 2.0,
+    "blur_k": 3,
+    "thresh": 0.5,
+    "kernel": 1,
+    "peak_ratio": 0.4,
+    "min_dist": 5,
+    "min_area": 10
+  },
+  "inputs": 96,
+  "tensors": 72,
+  "01_sparse": {
+    "reference": 11,
+    "count": 11,
+    "pipeline_s": 0.04334400000516325,
+    "client_s": 0.6836725999601185,
+    "device": "cpu",
+    "probability_max_diff": 0.0
+  },
+  "02_dense_touching": {
+    "reference": 87,
+    "count": 43,
+    "pipeline_s": 0.04164670000318438,
+    "client_s": 0.4138830000301823,
+    "device": "cpu",
+    "probability_max_diff": 0.0,
+    "uncovered": 4,
+    "best_under_half": 22,
+    "union_under_half": 20,
+    "merges": {
+      "10": [
+        1,
+        6,
+        13,
+        17,
+        18,
+        20,
+        30,
+        32,
+        53,
+        58,
+        65,
+        68,
+        76,
+        77,
+        80
+      ],
+      "13": [
+        71,
+        78,
+        83
+      ],
+      "14": [
+        40,
+        59
+      ],
+      "15": [
+        31,
+        70
+      ],
+      "16": [
+        42,
+        57,
+        62,
+        64
+      ],
+      "18": [
+        15,
+        21,
+        24,
+        28,
+        37,
+        79,
+        81
+      ],
+      "20": [
+        50,
+        56
+      ],
+      "28": [
+        23,
+        35
+      ],
+      "29": [
+        4,
+        27
+      ]
+    }
+  },
+  "03_low_contrast": {
+    "reference": 12,
+    "count": 50,
+    "pipeline_s": 0.056935700005851686,
+    "client_s": 0.4607374999905005,
+    "device": "cpu",
+    "probability_max_diff": 0.0
+  },
+  "reset_and_empty": true,
+  "missing_checkpoint": "<div class=\"status error\" role=\"status\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m15 9-6 6M9 9l6 6\"/></svg><div>Compact U-Net weights not found at D:\\Microscopic-Cell-Image-_Adhesion-Segmentation-and-Automatic-Counting-System-main\\project_notes\\session2_evidence\\absent_checkpoint\\unet_foreground_96.pth. Copy cell_seg/outputs/unet_foreground_96.pth to D:\\Microscopic-Cell-Image-_Adhesion-Segmentation-and-Automatic-Counting-System-main\\project_notes\\session2_evidence\\absent_checkpoint\\unet_foreground_96.pth.</div></div>"
+}

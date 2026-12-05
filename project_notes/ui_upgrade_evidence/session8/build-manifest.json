@@ -1,0 +1,91 @@
+﻿{
+    "windows":  "Microsoft Windows NT 10.0.26300.0",
+    "architecture":  "AMD64",
+    "local_build":  "cell_seg/outputs/ui_session8_portable_retry",
+    "builder_reported_mb":  1893,
+    "smoke_cells":  [
+                        11,
+                        43,
+                        50
+                    ],
+    "app_file_hashes_equal":  true,
+    "files":  [
+                  {
+                      "path":  "cell_seg/app.py",
+                      "sha256":  "ae91761af9cc7b02027e1a6eb90e1970872d7161f99f55fc8bf2048741359de0"
+                  },
+                  {
+                      "path":  "cell_seg/config.py",
+                      "sha256":  "b4808cf778df4c1f4e668b5aa172462c23d8ab1cff1aeb401314e7d50db17170"
+                  },
+                  {
+                      "path":  "cell_seg/core/pipeline.py",
+                      "sha256":  "bd1009964dbdd9f05eef11f7bad9d9d7ff69fefca633b4253e9ed1f2ca8765f4"
+                  },
+                  {
+                      "path":  "cell_seg/core/compact_unet.py",
+                      "sha256":  "403320007100f811cd932d285f11f2819915ab1d04c29406fd3f5d74772a738a"
+                  },
+                  {
+                      "path":  "cell_seg/core/boundary_correction.py",
+                      "sha256":  "43be1708d32357321de95b211a8e18acfa8a41cf123991f51d9be95342e7c613"
+                  },
+                  {
+                      "path":  "cell_seg/core/analysis.py",
+                      "sha256":  "4e984120505448d9d3483ac74bf8250aa87585ea3a45efe3f765729d20521dc9"
+                  },
+                  {
+                      "path":  "cell_seg/core/history.py",
+                      "sha256":  "a01fff6d0d1829f74f2423c778a1dd2fa3cfe11c84ae581fa3749cabe9ea0f3e"
+                  },
+                  {
+                      "path":  "cell_seg/core/mask_export.py",
+                      "sha256":  "6248a7afa28a8760bad852c1fc11619230178aa0d4f14c2755b4ca7c2b4e8254"
+                  },
+                  {
+                      "path":  "cell_seg/core/pdf_report.py",
+                      "sha256":  "dab26d7d471a4d1e1431a2196ef1c5db980f3886d50326c27797dfb79e184d26"
+                  },
+                  {
+                      "path":  "cell_seg/utils/pen_preview.js",
+                      "sha256":  "e815a378fbc325da9cdc332a1248a1423b89e40f722e48568347cd1c3afae496"
+                  },
+                  {
+                      "path":  "cell_seg/utils/history.js",
+                      "sha256":  "c365f0e310689e49997cec84509356c039a1e3893dce71fbe71101f6b4a37514"
+                  },
+                  {
+                      "path":  "cell_seg/samples/01_sparse.png",
+                      "sha256":  "e9762928b76c3a5847b60051d683951fac3659f01ad8fb9491307568e56941c3"
+                  },
+                  {
+                      "path":  "cell_seg/samples/02_dense_touching.png",
+                      "sha256":  "904e7afc4705767da6d537e04c3c3cd6f69a15905412b5007af13412ba453416"
+                  },
+                  {
+                      "path":  "cell_seg/samples/03_low_contrast.png",
+                      "sha256":  "5f113b5b41812dc089cd5e0ae03e52f87d33253e9f3031544e8851f9f9864818"
+                  },
+                  {
+                      "path":  "cell_seg/weights/unet_foreground_96.pth",
+                      "sha256":  "0ebc9a70655fa653b18e53325766d67bdf4aeaec6a3538d64efbdada50f4b662"
+                  },
+                  {
+                      "path":  "portable/Start Cell Segmentation.bat",
+                      "sha256":  "064172039497f800ca436f85ae9af0ddbee0844a36a928966f06b8908d87cf2e"
+                  },
+                  {
+                      "path":  "portable/HOW_TO_RUN.txt",
+                      "sha256":  "487eb69daa3d6574c88e6319617ffc248cc50514c40872bfcecb52c041fc7939"
+                  },
+                  {
+                      "path":  "portable/requirements-portable.txt",
+                      "sha256":  "a3b20b12ec505f109e476b862d09aab60450165f3c01349be3212dd4df38472e"
+                  },
+                  {
+                      "path":  "portable/build_portable.ps1",
+                      "sha256":  "515b2349fe9f09a6494845a8d7557558ded3158a1ca9e8ea62d22a5735dfecbe"
+                  }
+              ],
+    "pre_fix_launcher_sha256":  "030ff4c8b2aafa20f1536cf715acd1c7922c3663c2e2b4f232431dbbaab010bf"
+}

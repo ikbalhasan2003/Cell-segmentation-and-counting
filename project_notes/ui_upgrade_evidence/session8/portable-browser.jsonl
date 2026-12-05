@@ -1,0 +1,25 @@
+﻿{"check": "Chromium startup", "status": "pass", "version": "156.0.8078.4"}
+{"check": "launcher listening", "status": "pass", "phase": "initial", "command": ["cmd.exe", "/d", "/c", "Start Cell Segmentation.bat"], "pid": 29564, "port": 7925}
+{"check": "initial layout and invalid uploads", "status": "pass", "inputs": ["missing", "corrupt PNG", "16 × 16 PNG"]}
+{"check": "Output browser downloads and PDF text", "status": "pass", "serial": 1, "source": "01_sparse.png", "count": 11, "csv_rows": 11, "masks": 11, "timestamp": "2026-12-04 15:48:07 UTC", "sum_area": 830, "zip_sha256": "068b9f6cacbe5da51f7534e3f2de360c5895ab8428ffa053d275ed9adc28c726", "pdf_sha256": "ec04c84611b9c7540aa91ad99bf29338ea240c4aa6bc766cfbd2439503916e06"}
+{"check": "preview isolation and SQLite save retry", "status": "pass", "source": "01_sparse.png", "retry_run": "52f75a798cde42bbb5189cdddafdf41d", "rows_after_repeat": 1}
+{"check": "Output browser downloads and PDF text", "status": "pass", "serial": 2, "source": "02_dense_touching.png", "count": 44, "csv_rows": 44, "masks": 44, "timestamp": "2026-12-04 15:48:11 UTC", "sum_area": 32610, "zip_sha256": "186d0a269b66919522ba009ccb26c87ea84bcbc727a31794f6ca32270b4d2a0d", "pdf_sha256": "6c0645f801b56aa7ab155147ce44462f704cc91e2e1dbeb1ec10d2a8e53db56d"}
+{"check": "Output browser downloads and PDF text", "status": "pass", "serial": 3, "source": "02_dense_touching.png", "count": 46, "csv_rows": 46, "masks": 46, "timestamp": "2026-12-04 15:48:14 UTC", "sum_area": 30391, "zip_sha256": "fc08fcb867d5ebdc171f3ed6c01cafdb31a20afe96b1cfd58cb7a7b477d916bc", "pdf_sha256": "d9ab69e3e1f4c1abb690cba341eaea910622085db5f264f134949e5e68279088"}
+{"check": "regular geometry zoom and pen", "status": "pass", "width": 320, "height": 256, "mark_endpoints": [[237, 105], [262, 92]], "before": 43, "after": 44, "pending_threshold": 0.55, "pending_count": 46}
+{"check": "Output browser downloads and PDF text", "status": "pass", "serial": 4, "source": "03_low_contrast.png", "count": 50, "csv_rows": 50, "masks": 50, "timestamp": "2026-12-04 15:48:16 UTC", "sum_area": 32346, "zip_sha256": "68aaa7a9a4e4a16fa5706bb143b9ae60b91d591f895049c67354f29009b7b4b1", "pdf_sha256": "7b699770eca403179efbaba0f810cfedd1adcf4fc90f76067e0d9962e697efce"}
+{"check": "Output browser downloads and PDF text", "status": "pass", "serial": 5, "source": "blank-panorama.tiff", "count": 0, "csv_rows": 0, "masks": 0, "timestamp": "2026-12-04 15:48:20 UTC", "sum_area": 0, "zip_sha256": "2ac9aa73cc77f1d87bbb70feacea00c9a3d73ab3676b313c58c9610f704924f3", "pdf_sha256": "46d1df9240eb429fcb628c7c117aa5dc39b5d68f4c5d5deff2dd6f4d733fe48a"}
+{"check": "Reset and downscaled zero-cell pen alignment", "status": "pass", "original": [4300, 100], "processed": [4096, 95], "fit": [[1530, 32], [1920, 60]], "zoom": [[1620, 22], [2010, 65]]}
+{"check": "History popup, summary and both downloads", "status": "pass", "serial": 5, "source": "blank-panorama.tiff"}
+{"check": "History popup, summary and both downloads", "status": "pass", "serial": 4, "source": "03_low_contrast.png"}
+{"check": "History popup, summary and both downloads", "status": "pass", "serial": 3, "source": "02_dense_touching.png"}
+{"check": "History popup, summary and both downloads", "status": "pass", "serial": 2, "source": "02_dense_touching.png"}
+{"check": "History popup, summary and both downloads", "status": "pass", "serial": 1, "source": "01_sparse.png"}
+{"check": "external browser traffic blocked", "status": "pass", "phase": "initial", "attempted": []}
+{"check": "portable listener stopped", "status": "pass", "phase": "initial", "pid": 21600}
+{"check": "launcher listening", "status": "pass", "phase": "restart", "command": ["cmd.exe", "/d", "/c", "Start Cell Segmentation.bat"], "pid": 1956, "port": 7925}
+{"check": "History popup, summary and both downloads", "status": "pass", "serial": 2, "source": "02_dense_touching.png"}
+{"check": "Output browser downloads and PDF text", "status": "pass", "serial": 6, "source": "02_dense_touching.png", "count": 43, "csv_rows": 43, "masks": 43, "timestamp": "2026-12-04 15:48:31 UTC", "sum_area": 32610, "zip_sha256": "63389530a81d97a13169443988f915ff916fe00c9f0033c3b29af11dca252f1e", "pdf_sha256": "46e26c75ce2c35bff6130738c0e590fc2950c217e40856e0d903c86f578d0185"}
+{"check": "History popup, summary and both downloads", "status": "pass", "serial": 6, "source": "02_dense_touching.png"}
+{"check": "restart and pixel source reuse", "status": "pass", "row_count": 6, "linked_serial": 2, "new_serial": 6, "sqlite_integrity": "ok"}
+{"check": "external browser traffic blocked", "status": "pass", "phase": "restart", "attempted": []}
+{"check": "portable listener stopped", "status": "pass", "phase": "restart", "pid": 33652}

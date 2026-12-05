@@ -1,0 +1,8 @@
+2026-12-05 17:32:44,959 | INFO | utils.device | Using device: CPU (CUDA not available)
+2026-12-05 17:32:47,870 | INFO | core.pipeline | preprocess done in 0.01 s
+2026-12-05 17:32:47,935 | INFO | core.pipeline | unet done in 0.06 s
+2026-12-05 17:32:47,940 | INFO | core.pipeline | refine done in 0.01 s
+2026-12-05 17:32:47,968 | INFO | core.pipeline | watershed done in 0.03 s
+2026-12-05 17:32:47,977 | INFO | core.pipeline | analysis done in 0.01 s
+2026-12-05 17:32:47,988 | INFO | core.pipeline | visualize done in 0.01 s
+2026-12-05 17:32:47,988 | INFO | core.pipeline | Detected 43 cells
