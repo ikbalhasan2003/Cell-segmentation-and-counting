@@ -1,0 +1,37 @@
+{
+  "sample": "02_dense_touching.png",
+  "browser": "158.0.8127.37",
+  "preview": 43,
+  "corrected": 44,
+  "area": 32610,
+  "browser_preview_s": 0.3548585999524221,
+  "params": {
+    "clip": 2.0,
+    "blur_k": 3,
+    "thresh": 0.5,
+    "kernel": 1,
+    "peak_ratio": 0.4,
+    "min_dist": 5,
+    "min_area": 10
+  },
+  "confirmed_at": "2026-12-05T09:38:20.385639+00:00",
+  "summary": {
+    "count": 44,
+    "mean_area": 741.1363636363636,
+    "median_area": 485.0,
+    "std_area": 1168.5134221602227,
+    "area_range": [
+      11,
+      7411
+    ],
+    "min_area": 11,
+    "max_area": 7411,
+    "sum_area": 32610
+  },
+  "schema": {
+    "runs": "CREATE TABLE runs (\n                        serial INTEGER PRIMARY KEY AUTOINCREMENT,\n                        run_id TEXT NOT NULL UNIQUE,\n                        confirmed_at TEXT NOT NULL,\n                        source_kind TEXT NOT NULL,\n                        source_name TEXT NOT NULL,\n                        source_run_id TEXT,\n                        params_json TEXT NOT NULL,\n                        summary_json TEXT NOT NULL,\n                        source_path TEXT NOT NULL,\n                        thumbnail_path TEXT NOT NULL,\n                        display_path TEXT NOT NULL,\n                        zip_path TEXT NOT NULL,\n                        pdf_path TEXT NOT NULL\n                    )",
+    "sqlite_sequence": "CREATE TABLE sqlite_sequence(name,seq)"
+  },
+  "foreign_keys": [],
+  "integrity": "ok"
+}

@@ -1,0 +1,10 @@
+2026-12-05 17:36:31,948 | INFO | utils.device | Using device: CPU (CUDA not available)
+* Running on local URL:  http://127.0.0.1:7949
+* To create a public link, set `share=True` in `launch()`.
+2026-12-05 17:36:35,087 | INFO | core.pipeline | preprocess done in 0.01 s
+2026-12-05 17:36:35,153 | INFO | core.pipeline | unet done in 0.07 s
+2026-12-05 17:36:35,160 | INFO | core.pipeline | refine done in 0.01 s
+2026-12-05 17:36:35,187 | INFO | core.pipeline | watershed done in 0.03 s
+2026-12-05 17:36:35,196 | INFO | core.pipeline | analysis done in 0.01 s
+2026-12-05 17:36:35,208 | INFO | core.pipeline | visualize done in 0.01 s
+2026-12-05 17:36:35,208 | INFO | core.pipeline | Detected 43 cells
