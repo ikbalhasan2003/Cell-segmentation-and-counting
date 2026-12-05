@@ -1,4 +1,5 @@
 import csv
+import base64
 import importlib.util
 import io
 import json
@@ -10,6 +11,7 @@ import zipfile
 from pathlib import Path
 
 from playwright.sync_api import expect, sync_playwright
+from PIL import Image
 
 root = Path.cwd()
 raw = root / 'output/playwright/course-report'
@@ -47,9 +49,10 @@ with harness.server(command, run, run, 'course-report', 7949, False) as url, syn
     page.wait_for_function("document.querySelector('#draft-preview img')?.naturalWidth > 0")
     preview_s = time.perf_counter() - started
     shot('02-draft')
-    button('Pen').click()
+    button('Split line').click()
     canvas = page.locator('#draft-preview canvas')
-    canvas.scroll_into_view_if_needed()
+    frame = page.locator('#draft-preview .image-frame')
+    frame.scroll_into_view_if_needed()
     box = canvas.bounding_box()
     def point(x, y):
         return box['x'] + x * box['width'] / 320, box['y'] + y * box['height'] / 256
@@ -57,9 +60,17 @@ with harness.server(command, run, run, 'course-report', 7949, False) as url, syn
     page.mouse.down()
     page.mouse.move(*point(262, 92), steps=20)
     page.mouse.up()
+    pic = canvas.evaluate("c => c.toDataURL('image/png').split(',')[1]")
+    bounds = Image.open(io.BytesIO(base64.b64decode(pic))).getchannel('A').getbbox()
+    print('pen bounds', bounds, 'screen', box, flush=True)
+    assert bounds is not None
     shot('03-correction')
     button('Allow').click()
-    expect(page.get_by_role('tab', name='Output', exact=True)).to_have_attribute('aria-selected', 'true')
+    try:
+        expect(page.get_by_role('tab', name='Output', exact=True)).to_have_attribute('aria-selected', 'true', timeout=15000)
+    except AssertionError:
+        print(ascii(page.locator('body').inner_text()[-5000:]), flush=True)
+        raise
     expect(page.locator('#summary .main .v')).to_have_text('44')
     page.wait_for_function("document.querySelector('#hist img')?.naturalWidth > 0")
     shot('04-output')
